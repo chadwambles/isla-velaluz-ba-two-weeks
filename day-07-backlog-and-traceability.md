@@ -2,7 +2,7 @@
 
 **Capabilities shown:** prioritize a backlog or competing requests (28% of 201 postings), maintain requirements traceability (20%).
 
-**Deliverables:** an ordered backlog with a release line, a dependency map, and a traceability matrix ([`traceability-matrix.csv`](traceability-matrix.csv)).
+**Deliverables:** an ordered backlog with a release line, a dependency map, and a traceability matrix ([`traceability-matrix.csv`](eplc/traceability-matrix.csv)).
 
 ## How the order was decided
 

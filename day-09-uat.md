@@ -2,7 +2,7 @@
 
 **Capabilities shown:** plan and coordinate UAT (34% of 201 postings), design test cases and scripts (25%), query data with SQL (35%).
 
-**Deliverables:** a UAT plan, 30 test cases ([`test-cases.csv`](test-cases.csv)), and SQL that picks real closures to test against ([`sql/day-09-test-data.sql`](../sql/day-09-test-data.sql)).
+**Deliverables:** a UAT plan, 30 test cases ([`test-cases.csv`](test-cases.csv)), and SQL that picks real closures to test against ([`day-09-closures.ipynb`](day-09-closures.ipynb)).
 
 ## What UAT is for here
 
@@ -54,7 +54,7 @@ Severity 1 is defined by harm to the guest, not by how hard the bug is to fix. A
 
 ## Test data: real closures, picked with SQL
 
-Made-up scenarios test what the team imagined. Real closures test what happens. The queries in [`day-09-test-data.sql`](../sql/day-09-test-data.sql) pull five kinds of closure from 2025 to replay in the test environment.
+Made-up scenarios test what the team imagined. Real closures test what happens. The queries in [`day-09-closures.ipynb`](day-09-closures.ipynb) pull five kinds of closure from 2025 to replay in the test environment.
 
 | Scenario | Real example from 2025 | Tests | How often in 2025 |
 |---|---|---|---|

@@ -76,10 +76,10 @@ The baseline is on the [dashboard](https://public.tableau.com/app/profile/chad.w
 
 **What is ready for you**
 
-- Stories and acceptance criteria: [day 6](../day-06-user-stories/)
-- Order and dependencies: [day 7](../day-07-backlog-and-traceability/)
-- Test cases and replayable closures: [day 9](../day-09-uat/)
-- The queries behind every number above: [`sql/`](../sql/)
+- Stories and acceptance criteria: [day 6](day-06-user-stories.md)
+- Order and dependencies: [day 7](day-07-backlog-and-traceability.md)
+- Test cases and replayable closures: [day 9](day-09-uat.md)
+- The queries behind every number above: the notebooks for [day 2](day-02-data-profile.ipynb), [day 4](day-04-sizing-the-problem.ipynb), [day 8](day-08-build-the-measure-of-success.ipynb) and [day 9](day-09-closures.ipynb)
 
 **What I need from you.** T-shirt sizes checked, a view on the 2 minute target, and half an hour with Park Operations on EN-2.
 

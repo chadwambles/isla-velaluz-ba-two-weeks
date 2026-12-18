@@ -20,16 +20,16 @@ Each day maps to something business analyst job postings ask for. The percentage
 
 | Day | Work | Deliverable | Capability | Postings |
 |---|---|---|---|---|
-| [1](day-01-stakeholders-and-problem/) | Learn the business, map the stakeholders | Stakeholder map, problem statement | Elicit requirements from stakeholders | 44% |
-| [2](day-02-data-profile/) | Find and check the data | SQL data profile, data quality notes | Query data with SQL | 35% |
-| [3](day-03-current-state/) | Map how it works today | Current-state process map | Map processes and build flow diagrams | 33% |
-| [4](day-04-baseline/) | Size the problem | SQL baseline analysis | Identify and deliver process improvements | 46% |
-| [5](day-05-requirements/) | Turn needs into requirements | 22 requirements, future-state map | Translate business needs into technical requirements | 36% |
-| [6](day-06-user-stories/) | Write the work up for the team | 9 user stories with acceptance criteria | Write user stories, write acceptance criteria | 33%, 30% |
-| [7](day-07-backlog-and-traceability/) | Decide what goes first | Prioritized backlog, traceability matrix | Prioritize a backlog, maintain traceability | 28%, 20% |
-| [8](day-08-kpi-dashboard/) | Build the measure of success | Tableau KPI dashboard | Build dashboards | 26% |
-| [9](day-09-uat/) | Plan how it gets tested | UAT plan, 30 test cases | Plan and coordinate UAT, design test cases | 34%, 25% |
-| [10](day-10-readout/) | Report back | Sponsor readout, decision log | Communicate to technical and non-technical audiences | 17% |
+| [1](day-01-stakeholders-and-problem.md) | Learn the business, map the stakeholders | Stakeholder map, problem statement | Elicit requirements from stakeholders | 44% |
+| [2](day-02-data-profile.ipynb) | Find and check the data | SQL data profile, data quality notes | Query data with SQL | 35% |
+| [3](day-03-current-state.md) | Map how it works today | Current-state process map | Map processes and build flow diagrams | 33% |
+| [4](day-04-sizing-the-problem.ipynb) | Size the problem | SQL baseline analysis | Identify and deliver process improvements | 46% |
+| [5](day-05-requirements.md) | Turn needs into requirements | 22 requirements, future-state map | Translate business needs into technical requirements | 36% |
+| [6](day-06-user-stories.md) | Write the work up for the team | 9 user stories with acceptance criteria | Write user stories, write acceptance criteria | 33%, 30% |
+| [7](day-07-backlog-and-traceability.md) | Decide what goes first | Prioritized backlog, traceability matrix | Prioritize a backlog, maintain traceability | 28%, 20% |
+| [8](day-08-build-the-measure-of-success.ipynb) | Build the measure of success | Tableau KPI dashboard | Build dashboards | 26% |
+| [9](day-09-uat.md) | Plan how it gets tested | UAT plan, 30 test cases | Plan and coordinate UAT, design test cases | 34%, 25% |
+| [10](day-10-readout.md) | Report back | Sponsor readout, decision log | Communicate to technical and non-technical audiences | 17% |
 
 ## What the two weeks found
 
@@ -45,28 +45,23 @@ Each day maps to something business analyst job postings ask for. The percentage
 
 ## What is in this repo
 
-| Path | Contents |
+| File | Contents |
 |---|---|
-| `day-01` to `day-10` | One write-up per day. Each ends with what a new analyst gets wrong that day |
-| `day-07-backlog-and-traceability/traceability-matrix.csv` | 22 requirements traced to stories, test cases and KPIs |
-| `day-08-kpi-dashboard/data/` | The four tables the dashboard reads |
-| `day-09-uat/test-cases.csv` | 30 test cases, ready to use as a run sheet |
-| `sql/` | The queries for days 2, 4, 8 and 9 |
-| `two-weeks-sql.ipynb` | The same queries as one notebook |
-| `run.py` | Runs every SQL file from the command line |
+| `day-01`, `day-03`, `day-05`, `day-06`, `day-07`, `day-10` (`.md`) | The written days. Each ends with what a new analyst gets wrong that day |
+| `day-02-data-profile.ipynb` | Day 2: nine SQL checks on the closure log and the status feed |
+| `day-04-sizing-the-problem.ipynb` | Day 4: the 2025 baseline in SQL |
+| `day-08-build-the-measure-of-success.ipynb` | Day 8: the SQL that builds the dashboard's four tables |
+| `day-09-uat.md`, `day-09-closures.ipynb` | Day 9: the UAT plan, and the SQL that picks real closures to test against |
+| `eplc/traceability-matrix.csv` | 22 requirements traced to stories, test cases and KPIs |
+| `test-cases.csv` | 30 test cases, ready to use as a run sheet |
+| `data/` | The four tables the dashboard reads |
+| `Isla Velaluz Ride Reopening Alerts Baseline.twb` | The Tableau workbook |
 
 The process maps on days 3, 5 and 7 are written in Mermaid, so GitHub draws them on the page.
 
 ## Run the SQL
 
-On Kaggle, open `two-weeks-sql.ipynb` with the [Isla Velaluz dataset](https://www.kaggle.com/datasets/chadwambles/isla-velaluz-resort) attached and choose Run All.
-
-Locally:
-
-```
-pip install duckdb pandas
-python run.py "path/to/isla-velaluz/full"
-```
+Each SQL day is a notebook that runs SQL with DuckDB. On Kaggle, open one with the [Isla Velaluz dataset](https://www.kaggle.com/datasets/chadwambles/isla-velaluz-resort) attached and choose Run All. Locally, install `duckdb` and `pandas` and open it in VS Code or Jupyter.
 
 ## Tools
 
