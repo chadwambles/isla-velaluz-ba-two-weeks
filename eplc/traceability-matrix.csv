@@ -1,0 +1,23 @@
+requirement_id,requirement,source,priority,delivered_by,test_cases,kpi
+BR-1,Know a ride reopened without returning,"Complaints, day 3",Must,"US-1, US-2","TC-1.x, TC-2.x","K1, K4"
+BR-2,Know a ride will not reopen,Guest Services,Should,US-4,TC-4.x,K1
+BR-3,An answer for Guest Services,"Guest Services, day 3",Must,US-6,TC-6.x,K5
+BR-4,Measure use and effect,Product Manager,Must,US-7,TC-7.x,"K2, K3"
+FR-1,Opt in on a closed ride,Product Manager,Must,US-1,TC-1.1 to 1.4,K3
+FR-2,Push when taking guests,Complaints,Must,US-2,TC-2.1,K1
+FR-3,Wait for every hold,"Day 2, query 5",Must,US-3,TC-3.1 to 3.3,K2
+FR-4,"Alert on loading, not hold lifted",Park Operations,Must,"EN-1, US-2",TC-2.2,K2
+FR-5,Closed for the day,Guest Services,Should,US-4,TC-4.1 to 4.3,K1
+FR-6,Include posted wait,"Day 4, query 6",Should,US-2,TC-2.3,K4
+FR-7,Cancel and expire,Scope,Must,US-5,TC-5.1 to 5.3,K3
+FR-8,Several rides,Complaints,Could,US-8,TC-8.x,K3
+FR-9,Waves,Park Operations,Could,US-9,TC-9.x,K4
+FR-10,Expected reopening time,Scope,Won't,None,None,None
+NFR-1,Within 2 minutes,"Day 2, query 6",Must,"US-2, US-4","TC-2.1, TC-4.1",K2
+NFR-2,Accessible,Accessibility Services,Must,"US-1, US-2","TC-1.5, TC-2.5",None
+NFR-3,Many rides reopening at once,"Day 4, query 2",Must,US-2,TC-L.1,K2
+NFR-4,Timestamped records,"Day 2, query 4",Must,US-7,TC-7.1 to 7.4,"K2, K3"
+DR-1,Loading time to the minute,"Day 2, query 4",Must,EN-1,TC-E.1,K2
+DR-2,One source of truth,"Day 2, query 8",Must,EN-2,TC-E.2,None
+DR-3,Status for El Faro,"Day 2, query 9",Should,Parked,None,K1
+DR-4,Status for 11 other attractions,"Day 2, query 7",Could,Parked,None,None
